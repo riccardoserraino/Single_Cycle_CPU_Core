@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+type: software
+title: "RISC-V Single-Cycle CPU Design"
+abstract: "32-bit single-cycle RISC-V (RV32I) CPU designed and verified in Verilog."
+authors:
+  - family-names: "Serraino"
+    given-names: "Riccardo"
+date-released: 2025-03-23
+repository-code: "https://github.com/riccardoserraino/Single_Cycle_CPU_Core"
+license: MIT
